@@ -1,4 +1,4 @@
-The WorldWind API contains over 100 code examples that show how to perform all manner of tasks, from creating the most basic WorldWind application to using complex, advanced functionality.
+The WorldWind SDK contains over 100 code examples that show how to perform all manner of tasks, from creating the most basic WorldWind application to using complex, advanced functionality.
 
 Below are brief descriptions of selected example programs.  All examples can be found in the [GitHub repository](https://github.com/WorldWindEarth/WorldWindJava/tree/develop/src/gov/nasa/worldwindx/examples).
 
