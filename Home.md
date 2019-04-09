@@ -1,6 +1,6 @@
 # Overview
 
-WorldWind Java provides a rich set of features for displaying and interacting with geographic data and representing a wide range of geometric objects.
+The [WorldWind Java API](https://worldwind.earth/WorldWindJava) provides a rich set of features for displaying and interacting with geographic data and representing a wide range of geometric objects.
 
 ## General Features
 - Open-source, high-performance 3D Virtual globe API and SDK
@@ -56,6 +56,6 @@ WorldWind Java provides a rich set of features for displaying and interacting wi
 - Animation: View, globe, object
 - Local data cache
 - Automatic region sorting
-- Over 100 programming examples
-- API documentation
-- Community support forum
+- [[Over 100 programming examples|Examples]]
+- [API documentation](https://worldwind.earth/WorldWindJava)
+- [Community support forum](https://forum.worldwindcentral.com/forum/world-wind-java-forums)
