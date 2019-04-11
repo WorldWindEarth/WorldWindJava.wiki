@@ -1,4 +1,5 @@
 * [[Home|home]]
 * _Developers Guide_
-    * [[Get Started|Get Started]]
-    * [[Examples|Examples]]
+    * [[Get Started|get-started]]
+    * [[Examples|examples]]
+    * [[Tutorials|tutorials]]
