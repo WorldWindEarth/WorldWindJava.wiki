@@ -16,7 +16,7 @@
 
 [[Adding New Tactical Symbols|adding-new-tactical-symbols]] - Describes how custom symbols may be created.
 
-[[Tactical Graphics"|tactical-graphics]] - Describes how to display tactical graphic symbol sets.
+[[Tactical Graphics|tactical-graphics]] - Describes how to display tactical graphic symbol sets.
 
 [[Tactical Graphic Status|tactical-graphic-status]] - Lists all of the tactical graphics defined in MIL-STD-2525C, and shows which graphics are supported in WorldWind.
 
