@@ -1,4 +1,5 @@
 * [[Home|home]]
+* [[Releases|releases]]
 * _Developers Guide_
     * [[Get Started|get-started]]
     * [[Examples|examples]]
