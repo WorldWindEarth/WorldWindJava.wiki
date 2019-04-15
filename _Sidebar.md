@@ -4,6 +4,6 @@
     * [[Get Started|get-started]]
     * [[Examples|examples]]
     * [[Tutorials|tutorials]]
-        * _Basics_
+        * _Basics: Common Problems, etc._
         * _Custom Shapes_
         * _Tactical Symbols_
