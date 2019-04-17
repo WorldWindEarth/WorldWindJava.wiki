@@ -1,5 +1,9 @@
 
-[GitHub Releases](https://github.com/WorldWindEarth/WorldWindJava/releases) has the WorldWind Java release artifacts and detailed release change logs. Information about the WorldWind releases is listed here.
+[GitHub Releases](https://github.com/WorldWindEarth/WorldWindJava/releases) has the WorldWind Java release artifacts and detailed release change logs. 
+
+The [develop branch](https://github.com/WorldWindEarth/WorldWindJava/tree/develop) contains the latest fixes and enhancements and may be used to build the library before an official release is "released".
+
+Summary information about the WorldWind releases is listed here. 
 
 ---
 
